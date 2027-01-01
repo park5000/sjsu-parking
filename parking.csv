@@ -32143,3 +32143,7 @@ fetched_at,source_updated,garage,status,percent
 2026-12-31T16:40:28,"12/31/2026, 4:37:19 PM",West Garage,ok,2
 2026-12-31T16:40:28,"12/31/2026, 4:37:19 PM",South Garage,ok,2
 2026-12-31T16:40:28,"12/31/2026, 4:37:19 PM",South Campus Garage,ok,0
+2026-12-31T16:50:30,"12/31/2026, 4:45:19 PM",North Garage,ok,0
+2026-12-31T16:50:30,"12/31/2026, 4:45:19 PM",West Garage,ok,2
+2026-12-31T16:50:30,"12/31/2026, 4:45:19 PM",South Garage,ok,1
+2026-12-31T16:50:30,"12/31/2026, 4:45:19 PM",South Campus Garage,ok,0
