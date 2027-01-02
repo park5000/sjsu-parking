@@ -32467,3 +32467,7 @@ fetched_at,source_updated,garage,status,percent
 2027-01-01T19:20:07,"1/1/2027, 7:17:27 PM",West Garage,ok,3
 2027-01-01T19:20:07,"1/1/2027, 7:17:27 PM",South Garage,ok,2
 2027-01-01T19:20:07,"1/1/2027, 7:17:27 PM",South Campus Garage,ok,0
+2027-01-01T19:30:09,"1/1/2027, 7:25:27 PM",North Garage,ok,0
+2027-01-01T19:30:09,"1/1/2027, 7:25:27 PM",West Garage,ok,3
+2027-01-01T19:30:09,"1/1/2027, 7:25:27 PM",South Garage,ok,2
+2027-01-01T19:30:09,"1/1/2027, 7:25:27 PM",South Campus Garage,ok,0
